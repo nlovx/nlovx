@@ -1,0 +1,6 @@
+<div align="center">
+<img src="assets/hero.png" width="900" alt="nlovx. chmod 000 reality.">
+<img src="assets/skills.png" width="900" alt="SYSTEMS ENGINEERING: Windows &amp; Linux internals, Kernel-mode development, Driver development, Memory management, Low-level architecture, Performance optimization; OFFENSIVE SECURITY: Red teaming, Custom security tooling, Penetration testing, Vulnerability research, Security automation, Adversary simulation; REVERSE ENGINEERING: Malware analysis, Static &amp; dynamic analysis, Binary analysis, x86-64 assembly, Debugging &amp; disassembly, Executable internals; CRYPTOGRAPHY: Cryptographic protocol design, Custom protocol implementation, Applied cryptography, Encryption &amp; authentication, Secure communications, Blockchain technologies; ARTIFICIAL INTELLIGENCE: Custom AI development, Machine learning, LLM systems &amp; agents, Computer vision, Model training &amp; integration, Intelligent automation; SOFTWARE ENGINEERING: Software architecture, High-performance applications, Concurrent programming, Network programming, Client-server systems, Backend infrastructure">
+<img src="assets/stack.png" width="900" alt="Technical stack: systems, general purpose, web and backend, scripting, GPU and compute, blockchain. Tools and technologies.">
+<img src="assets/god-hand.gif" width="900" alt="Animated particle hands">
+</div>
